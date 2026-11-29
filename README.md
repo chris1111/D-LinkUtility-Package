@@ -2,6 +2,8 @@
 
 [![pages-build-deployment](https://github.com/chris1111/D-LinkUtility-Package/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/chris1111/D-LinkUtility-Package/actions/workflows/pages/pages-build-deployment)
 
+##### New drivers for Mediatek Adapter [MTUSBLegacy](https://github.com/chris1111/MTUSBLegacy) MediaTek / Ralink USB Wi-Fi driver on macOS Big Sur 11 → Tahoe 26 without root patching.
+
 ### Drivers for Mediatek 802.11n and 802.11ac USB Wi-Fi adapters
 - ( 🚫  It does not work on [Realtek](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) adapters)
 
